@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+.env
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# IDE / Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Wokwi (cache local, se houver)
+.wokwi/
+
+# Firmware / upload (binários gerados)
+*.uf2
+*.bin
+*.hex
+
+# Logs e temporários
+*.log
+*.tmp
+.cache/
